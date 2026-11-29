@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480">
+  <defs>
+    <linearGradient id="square-gradient" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#194A66" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#1DA89F" stop-opacity="1"/>
+      <stop offset="1" stop-color="#87D9C0" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="circle-gradient" cx="0.5" cy="0.5" fx="0.35" fy="0.3" r="0.5">
+      <stop offset="0" stop-color="#FFF7DC" stop-opacity="1"/>
+      <stop offset="0.55" stop-color="#FFAE50" stop-opacity="1"/>
+      <stop offset="1" stop-color="#C64E24" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <g id="level-1" stroke="#173747" stroke-width="1.92" transform="matrix(0.978147600733806 -0.207911690817759 0.207911690817759 0.978147600733806 110 80)">
+    <rect x="0" y="0" width="160" height="160" fill="url(#square-gradient)"/>
+    <circle cx="57.6" cy="57.6" r="35.2" fill="url(#circle-gradient)" opacity="0.95" transform="translate(4.8 0)"/>
+    <line x1="25.6" y1="105.6" x2="97.6" y2="105.6" stroke="#D5F5EF"/>
+    <polyline points="25.6,132.8 48,118.4 67.2,131.2 97.6,112" fill="none" stroke="#D5F5EF"/>
+    <g id="level-2" transform="translate(150 72) scale(0.78 0.78)">
+      <rect x="0" y="0" width="160" height="160" fill="url(#square-gradient)"/>
+      <circle cx="57.6" cy="57.6" r="35.2" fill="url(#circle-gradient)" opacity="0.95" transform="translate(4.8 0)"/>
+      <line x1="25.6" y1="105.6" x2="97.6" y2="105.6" stroke="#D5F5EF"/>
+      <polyline points="25.6,132.8 48,118.4 67.2,131.2 97.6,112" fill="none" stroke="#D5F5EF"/>
+      <g id="level-3" transform="translate(150 72) scale(0.78 0.78)">
+        <rect x="0" y="0" width="160" height="160" fill="url(#square-gradient)"/>
+        <circle cx="57.6" cy="57.6" r="35.2" fill="url(#circle-gradient)" opacity="0.95" transform="translate(4.8 0)"/>
+        <line x1="25.6" y1="105.6" x2="97.6" y2="105.6" stroke="#D5F5EF"/>
+        <polyline points="25.6,132.8 48,118.4 67.2,131.2 97.6,112" fill="none" stroke="#D5F5EF"/>
+        <g id="level-4" transform="translate(150 72) scale(0.78 0.78)">
+          <rect x="0" y="0" width="160" height="160" fill="url(#square-gradient)"/>
+          <circle cx="57.6" cy="57.6" r="35.2" fill="url(#circle-gradient)" opacity="0.95" transform="translate(4.8 0)"/>
+          <line x1="25.6" y1="105.6" x2="97.6" y2="105.6" stroke="#D5F5EF"/>
+          <polyline points="25.6,132.8 48,118.4 67.2,131.2 97.6,112" fill="none" stroke="#D5F5EF"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

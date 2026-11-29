@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 489.661038331599 489.661038331599">
+  <defs>
+    <rect x="0" y="0" width="50" height="50" id="cell_id"/>
+  </defs>
+  <g id="chessboard" stroke="#475569" stroke-width="0.55" transform="translate(174.119841047145 32.698484809835) rotate(45 0 0) scale(1 0.5)">
+    <g id="light-cells" fill="white">
+      <use href="#cell_id" x="0" y="0" transform="rotate(90 25 25)"/>
+      <use href="#cell_id" x="100" y="0" transform="rotate(90 125 25)"/>
+      <use href="#cell_id" x="200" y="0" transform="rotate(90 225 25)"/>
+      <use href="#cell_id" x="300" y="0" transform="rotate(90 325 25)"/>
+      <use href="#cell_id" x="50" y="50" transform="rotate(90 75 75)"/>
+      <use href="#cell_id" x="150" y="50" transform="rotate(90 175 75)"/>
+      <use href="#cell_id" x="250" y="50" transform="rotate(90 275 75)"/>
+      <use href="#cell_id" x="350" y="50" transform="rotate(90 375 75)"/>
+      <use href="#cell_id" x="0" y="100" transform="rotate(90 25 125)"/>
+      <use href="#cell_id" x="100" y="100" transform="rotate(90 125 125)"/>
+      <use href="#cell_id" x="200" y="100" transform="rotate(90 225 125)"/>
+      <use href="#cell_id" x="300" y="100" transform="rotate(90 325 125)"/>
+      <use href="#cell_id" x="50" y="150" transform="rotate(90 75 175)"/>
+      <use href="#cell_id" x="150" y="150" transform="rotate(90 175 175)"/>
+      <use href="#cell_id" x="250" y="150" transform="rotate(90 275 175)"/>
+      <use href="#cell_id" x="350" y="150" transform="rotate(90 375 175)"/>
+      <use href="#cell_id" x="0" y="200" transform="rotate(90 25 225)"/>
+      <use href="#cell_id" x="100" y="200" transform="rotate(90 125 225)"/>
+      <use href="#cell_id" x="200" y="200" transform="rotate(90 225 225)"/>
+      <use href="#cell_id" x="300" y="200" transform="rotate(90 325 225)"/>
+      <use href="#cell_id" x="50" y="250" transform="rotate(90 75 275)"/>
+      <use href="#cell_id" x="150" y="250" transform="rotate(90 175 275)"/>
+      <use href="#cell_id" x="250" y="250" transform="rotate(90 275 275)"/>
+      <use href="#cell_id" x="350" y="250" transform="rotate(90 375 275)"/>
+      <use href="#cell_id" x="0" y="300" transform="rotate(90 25 325)"/>
+      <use href="#cell_id" x="100" y="300" transform="rotate(90 125 325)"/>
+      <use href="#cell_id" x="200" y="300" transform="rotate(90 225 325)"/>
+      <use href="#cell_id" x="300" y="300" transform="rotate(90 325 325)"/>
+      <use href="#cell_id" x="50" y="350" transform="rotate(90 75 375)"/>
+      <use href="#cell_id" x="150" y="350" transform="rotate(90 175 375)"/>
+      <use href="#cell_id" x="250" y="350" transform="rotate(90 275 375)"/>
+      <use href="#cell_id" x="350" y="350" transform="rotate(90 375 375)"/>
+    </g>
+    <g id="dark-cells" fill="black">
+      <use href="#cell_id" x="50" y="0" transform="rotate(180 75 25)"/>
+      <use href="#cell_id" x="150" y="0" transform="rotate(180 175 25)"/>
+      <use href="#cell_id" x="250" y="0" transform="rotate(180 275 25)"/>
+      <use href="#cell_id" x="350" y="0" transform="rotate(180 375 25)"/>
+      <use href="#cell_id" x="0" y="50" transform="rotate(180 25 75)"/>
+      <use href="#cell_id" x="100" y="50" transform="rotate(180 125 75)"/>
+      <use href="#cell_id" x="200" y="50" transform="rotate(180 225 75)"/>
+      <use href="#cell_id" x="300" y="50" transform="rotate(180 325 75)"/>
+      <use href="#cell_id" x="50" y="100" transform="rotate(180 75 125)"/>
+      <use href="#cell_id" x="150" y="100" transform="rotate(180 175 125)"/>
+      <use href="#cell_id" x="250" y="100" transform="rotate(180 275 125)"/>
+      <use href="#cell_id" x="350" y="100" transform="rotate(180 375 125)"/>
+      <use href="#cell_id" x="0" y="150" transform="rotate(180 25 175)"/>
+      <use href="#cell_id" x="100" y="150" transform="rotate(180 125 175)"/>
+      <use href="#cell_id" x="200" y="150" transform="rotate(180 225 175)"/>
+      <use href="#cell_id" x="300" y="150" transform="rotate(180 325 175)"/>
+      <use href="#cell_id" x="50" y="200" transform="rotate(180 75 225)"/>
+      <use href="#cell_id" x="150" y="200" transform="rotate(180 175 225)"/>
+      <use href="#cell_id" x="250" y="200" transform="rotate(180 275 225)"/>
+      <use href="#cell_id" x="350" y="200" transform="rotate(180 375 225)"/>
+      <use href="#cell_id" x="0" y="250" transform="rotate(180 25 275)"/>
+      <use href="#cell_id" x="100" y="250" transform="rotate(180 125 275)"/>
+      <use href="#cell_id" x="200" y="250" transform="rotate(180 225 275)"/>
+      <use href="#cell_id" x="300" y="250" transform="rotate(180 325 275)"/>
+      <use href="#cell_id" x="50" y="300" transform="rotate(180 75 325)"/>
+      <use href="#cell_id" x="150" y="300" transform="rotate(180 175 325)"/>
+      <use href="#cell_id" x="250" y="300" transform="rotate(180 275 325)"/>
+      <use href="#cell_id" x="350" y="300" transform="rotate(180 375 325)"/>
+      <use href="#cell_id" x="0" y="350" transform="rotate(180 25 375)"/>
+      <use href="#cell_id" x="100" y="350" transform="rotate(180 125 375)"/>
+      <use href="#cell_id" x="200" y="350" transform="rotate(180 225 375)"/>
+      <use href="#cell_id" x="300" y="350" transform="rotate(180 325 375)"/>
+    </g>
+  </g>
+</svg>
